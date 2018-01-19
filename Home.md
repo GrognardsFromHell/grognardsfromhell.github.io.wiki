@@ -6,6 +6,6 @@ git push origin v1.0.X
 
 
 To clear release:
-git tag -d v1.0.XX
-git push origin :refs/tags/v1.0.XX
-Delete from appveyor history
+git tag -d v1.0.XX<br>
+git push origin :refs/tags/v1.0.XX<br>
+Delete from appveyor history (otherwise it won't overwrite)
