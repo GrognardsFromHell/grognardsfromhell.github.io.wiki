@@ -5,7 +5,8 @@ git tag v1.0.X<br>
 git push origin v1.0.X
 
 
-To clear release:
+## To clear release:
 git tag -d v1.0.XX - removes local tag<br>
 git push origin :refs/tags/v1.0.XX - removes remote tag<br>
-Delete from appveyor history (otherwise it won't overwrite)
+Delete from appveyor history (otherwise it won't overwrite)<br>
+Delete from GitHub Releases
