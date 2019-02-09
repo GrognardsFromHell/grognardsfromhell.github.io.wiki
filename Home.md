@@ -4,6 +4,7 @@ GitShell<br>
 git tag v1.0.X<br>
 git push origin v1.0.X
 
+Appveyor: TemplePlus Nightly!!!!
 
 ## To clear release:
 git tag -d v1.0.XX - removes local tag<br>
