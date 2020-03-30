@@ -7,6 +7,7 @@ git tag v1.0.X<br>
 git push origin v1.0.X
 
 Appveyor: Use TemplePlus Nightly!!!!<br>
+https://ci.appveyor.com/project/templeplus/templeplus<br>
 
 Update RELEASES file here:<br>
 https://github.com/GrognardsFromHell/grognardsfromhell.github.io/tree/master/update-feeds/stable<br>
