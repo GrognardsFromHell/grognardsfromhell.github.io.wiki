@@ -1,4 +1,4 @@
-##Making a release
+##Making a release  
 Tag a commit as v1.0.XXX and push to origin. This triggers the AppVeyor release script, which will prepare a release to Github.  
 Afterwards, you need to update the RELEASES file on this repository to let the auto-updater know about the latest release. The RELEASES file is auto-generated as part of the AppVeyor artifacts.
 
